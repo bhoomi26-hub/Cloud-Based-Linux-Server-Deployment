@@ -97,6 +97,7 @@ Run server health check:
 - Web Server: Apache
 - Deployment Status: Successfully deployed
 - Website Access: Public IPv4 address of the EC2 server
+- [View Live Website](http://13.211.159.199)
 
 ## Testing Results
 
